@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LittlePetsChatLoader", "LittlePetsChatLoader.csproj", "{C0E8625E-1A4F-2D3D-1793-0B0F8EA2304B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TouhouPets", "..\TouhouPets\TouhouPets.csproj", "{591E13D4-B168-5F50-7989-E96A1B5271F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C0E8625E-1A4F-2D3D-1793-0B0F8EA2304B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0E8625E-1A4F-2D3D-1793-0B0F8EA2304B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0E8625E-1A4F-2D3D-1793-0B0F8EA2304B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0E8625E-1A4F-2D3D-1793-0B0F8EA2304B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{591E13D4-B168-5F50-7989-E96A1B5271F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{591E13D4-B168-5F50-7989-E96A1B5271F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{591E13D4-B168-5F50-7989-E96A1B5271F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{591E13D4-B168-5F50-7989-E96A1B5271F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B36F5634-19CA-4A8E-A8B2-C0B048987868}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,47 @@
+Dialogue: {
+	0: 哇，我正在通过螺线子的对话注册器说话
+	1: 这真是太酷啦
+	2: 什么什么你说权重写太高了，权重是什么意思
+}
+
+Configs: {
+	MyConfig: {
+		DisplayName: My Config
+
+		nestedList: {
+			Label: nested List
+			Tooltip: ""
+		}
+
+		MyInt: {
+			Label: My Int
+			Tooltip: ""
+		}
+
+		MyBool: {
+			Label: My Bool
+			Tooltip: ""
+		}
+
+		Headers.111111: 111111 Header
+
+		MyFloat: {
+			Label: My Float
+			Tooltip: ""
+		}
+
+		MyVector2: {
+			Label: My Vector2
+			Tooltip: ""
+		}
+	}
+
+	ListObject`1: {
+		Tooltip: ""
+
+		List: {
+			Label: List
+			Tooltip: ""
+		}
+	}
+}

@@ -1,0 +1,4 @@
+displayName = 小伙伴对话加载器
+author = 话有点密了熬
+version = 0.1
+modReferences = TouhouPets
